@@ -322,6 +322,8 @@ int8 App_DSST_objID               ; variable to temporary hold parameter for dSc
 int8 App_DSST_objSTATE            ; variable to temporary hold parameter for dScriptServerTrigger
 int8 App_DSST_active              ; variable to hold the number of still queued jobs for dScriptServerSender (debug display only)
 
+const BOOTHB_FIRST 30              ; first heartbeat after boot was completed (in 100ms steps = 3 seconds)
+const BOOTHB_REPEAT 300            ; repeated heartbeat after boot was completed (in 100ms steps = 30 seconds)
 const DSST_QSIZE 16               ; size of the dScriptServer trigger queue (ring buffer)
 int8  App_DSST_QCmd[DSST_QSIZE]   ; queued dScriptServer trigger: command id
 int8  App_DSST_QObj[DSST_QSIZE]   ; queued dScriptServer trigger: object id
