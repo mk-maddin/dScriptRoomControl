@@ -162,7 +162,7 @@ case $room in
 		shutters=0
 		autoio='false'
 		shift;;
-	gaeste)
+	helena)
 		lights=1
 		lightsmax=12
 		shutters=2
@@ -404,7 +404,7 @@ case $room in
 		"${dScriptRoom}" ${verbose} --board="${board}" --mode='io' --ioid=7 --iotype='motion' --ioentity="1"
 		"${dScriptRoom}" ${verbose} --board="${board}" --mode='io' --ioid=8 --iotype='light' --ioentity=" " #does not exist on ds378
 		shift;;
-	gaeste)
+	helena)
 		[ -z "${ip}" ] && ip='192.168.28.51'
 		# shutter / raffstore configuration		
 		"${dScriptRoom}" ${verbose} --board="${board}" --mode='shutter' --shutterid=1 --shuttertype="roller" --closingtime="$rollerWindowTime"
